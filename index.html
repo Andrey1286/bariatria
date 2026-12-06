@@ -1025,7 +1025,7 @@ kbd{font-family:var(--mono);font-size:11.5px;background:rgba(244,239,227,.12);bo
 
     <div class="callout info rise" style="--i:4">
       <svg class="ic"><use href="#i-info"/></svg>
-      <div><b>Как говорить о результате</b>Современный стандарт отчётности — %TWL (процент общей потери массы тела), а не %EWL: он сопоставим между операциями и не зависит от выбора «идеального веса». Целевой ответ ≥20–25% TWL к 18–24 мес.
+      <div><b>Как говорить о результате</b>Современный стандарт отчётности — %TWL (процент общей потери массы тела), а не %EWL (процент потери избыточной массы тела): он сопоставим между операциями и не зависит от выбора «идеального веса». Целевой ответ ≥20–25% TWL к 18–24 мес.
       <button class="goto no-print" data-goto="recidiv">Калькулятор %TWL/%EWL и ведение рецидива →</button></div>
     </div>
   </div></div>
@@ -1724,7 +1724,7 @@ kbd{font-family:var(--mono);font-size:11.5px;background:rgba(244,239,227,.12);bo
           <div class="field"><label for="rgWN">Надир (мин. вес), кг</label><input type="number" id="rgWN" value="88" min="40" max="350" inputmode="decimal"></div>
           <div class="field"><label for="rgH">Рост, см</label><input type="number" id="rgH" value="170" min="130" max="220" inputmode="numeric"></div>
         </div>
-        <p style="font-size:12px;margin-top:10px;color:var(--ink-3)">%EWL считается от «идеального» веса при ИМТ 25. Оценивать ответ — после 12–18 мес; раньше цифры неинформативны.</p>
+        <p style="font-size:12px;margin-top:10px;color:var(--ink-3)">%EWL (процент потери избыточной массы тела) считается от «идеального» веса при ИМТ 25. Оценивать ответ — после 12–18 мес; раньше цифры неинформативны.</p>
         <div class="calc-out" id="rgOut" style="margin-top:10px" aria-live="polite"></div>
       </div>
       <div style="min-width:0;display:flex;flex-direction:column;gap:14px">
@@ -1742,7 +1742,7 @@ kbd{font-family:var(--mono);font-size:11.5px;background:rgba(244,239,227,.12);bo
           <p><b>1.</b> Структурированная программа: диетолог + поведенческая терапия (первая линия всем). → <b>2.</b> Фармакотерапия: семаглутид 2,4 / тирзепатид (дополнительно ≈8–13% массы). → <b>3.</b> Эндоскопическая ревизия: сужение соустья (TORe) / ревизия рукава — данные растут. → <b>4.</b> Хирургическая ревизия (рукав → ГШ/SADI; ГШ → дистализация) — экспертный центр, при анатомической причине.</p>
           <div class="callout warn" style="margin-bottom:0">
             <svg class="ic"><use href="#i-info"/></svg>
-            <div><b>Ориентиры:</b> %TWL &lt;20% (или %EWL &lt;50%) к 18–24 мес — субоптимальный ответ; возврат &gt;20% достигнутой потери — значимый рецидив (определения варьируют). Небольшой возврат 5–10% от надира физиологичен.</div>
+            <div><b>Ориентиры:</b> %TWL &lt;20% (или %EWL (процент потери избыточной массы тела) &lt;50%) к 18–24 мес — субоптимальный ответ; возврат &gt;20% достигнутой потери — значимый рецидив (определения варьируют). Небольшой возврат 5–10% от надира физиологичен.</div>
           </div>
         </div>
       </div>
@@ -2392,7 +2392,7 @@ var supOp='sg';
     else{cls='v-warn';verdict='Субоптимальный ответ (<20% TWL)'}
     var html='<div style="display:flex;gap:18px;flex-wrap:wrap;margin-bottom:8px">'
       +'<div><span style="font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)">%TWL</span><div class="bignum">'+fmt(twl)+'%</div></div>'
-      +'<div><span style="font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)">%EWL</span><div class="bignum">'+fmt(ewl)+'%</div></div>'
+      +'<div><span style="font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)">%EWL (процент потери избыточной массы тела)</span><div class="bignum">'+fmt(ewl)+'%</div></div>'
       +'<div><span style="font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)">Возврат от надира</span><div class="bignum" style="color:'+(regain>20?'var(--red-deep)':'var(--acc-deep)')+'">'+fmt(regain)+'%</div></div></div>'
       +'<div class="verdict" style="font-size:19px">'+verdict+'</div>';
     if(regain>20)html+='<p><b>Значимый рецидив (&gt;20% достигнутой потери)</b> — показано обследование: поведение → анатомия (ФГДС/пассаж) → лекарства/PBH → психика. Ступени лечения ниже.</p>';
